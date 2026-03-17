@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "ZenPulse",
+    "slug": "zenpulse-ai-meditation",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zenpulse.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#050714"
+      },
+      "package": "com.zenpulse.app"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
